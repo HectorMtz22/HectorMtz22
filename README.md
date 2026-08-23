@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2E9EF7&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Hector+Flores+Martinez;Software+Engineer+%7C+Full-Stack+Developer;Building+POS+%26+Kiosk+Systems+at+Playtica;Full-Stack+by+Day%2C+ESP32+Tinkerer+by+Night" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2E9EF7&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Hector+Flores+Martinez;Software+Engineer+%7C+Full-Stack+Developer;Shipping+Fintech+at+Enroute+%28Vestwell%29;Full-Stack+by+Day%2C+ESP32+Tinkerer+by+Night" alt="Typing SVG" />
 
-### Building and scaling web apps — from POS systems to sales platforms
+### Building and scaling web apps — from POS & kiosk systems to fintech savings platforms
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hectorfloresmtz/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HectorMtz22)
@@ -16,17 +16,18 @@
 ## About Me
 
 ```yaml
-current_role: Software Engineer @ Playtica
-focus:        POS & Kiosk systems — Flutter · NestJS · PostgreSQL
+current_role: Senior Software Engineer @ Enroute (Vestwell)
+focus:        Fintech & full-stack — React · NestJS · PostgreSQL
 location:     Monterrey, MX · UTC−6
-previously:   Full-Stack Developer @ iOS Offices
+previously:   Software Engineer @ Playtica · Full-Stack Developer @ iOS Offices
 fav_stack:    TypeScript · React · PostgreSQL
 experience:   3+ years shipping web & app platforms
 ```
 
-- 🏗️ Currently building **POS & kiosk systems** from the ground up at **Playtica** — Flutter · Dart · NestJS · PostgreSQL
-- 💳 Wired in card payments (Getnet · Santander); live across multiple branches and growing
-- 🌐 Previously led a **sales-platform front-end redesign** serving **10,000+ partners** at iOS Offices (React · PHP/CakePHP)
+- 💰 Currently shipping **fintech features** for **Vestwell** at **Enroute** — workplace savings platform (React · NestJS)
+- 🏗️ Built **Playtica's POS & kiosk systems** from the ground up — Flutter · Dart · NestJS · PostgreSQL; live across branches and growing
+- 💳 Wired in card payments (Getnet · Santander); trained gerentes, cashiers & admins — drove adoption across locations
+- 🌐 Led a **sales-platform front-end redesign** serving **10,000+ partners** at iOS Offices — reusable React components & smoother UX (React · PHP/CakePHP)
 - 🧰 Comfortable across the stack — React/Next.js front-ends, Node/NestJS back-ends, REST APIs
 - 🤖 Side-questing on an **AI speech-translation app** (Python · Whisper) and a **native macOS app** (Swift)
 - 🔌 Still tinker with **ESP32 / Arduino** on the side — software + hardware is my happy place
@@ -102,8 +103,9 @@ experience:   3+ years shipping web & app platforms
 
 ## Experience
 
-- **Software Engineer** · Playtica *(2026 – Present)* — Building a POS platform from zero (Flutter · NestJS · PostgreSQL); live across multiple branches and growing.
-- **Full-Stack Developer** · iOS Offices *(2023 – 2026)* — Front-end redesign + internal CRM/reporting/scheduling tools for a 10,000+ partner network (React · PHP/CakePHP).
+- **Senior Software Engineer** · Enroute (Vestwell) *(2026.08 – Present)* — Shipping fintech features end-to-end for Vestwell's workplace savings platform (React · NestJS); owned full-stack architecture, reviews & releases; built integrations & internal tooling.
+- **Software Engineer** · Playtica *(2026.01 – 2026.08)* — Built the POS platform from the ground up (Flutter · Dart · NestJS · PostgreSQL); wired in payments (Getnet Santander), trained staff, drove adoption across locations.
+- **Full-Stack Developer** · iOS Offices *(2023.08 – 2026.01)* — Led the front-end redesign serving 10,000+ partners; built reusable React components & animations; shipped internal CRM/reporting/scheduling modules (React · PHP/CakePHP).
 - **Developer Intern** · FFyL, UANL *(2023)* — Internal web tools + an interactive, Google-Maps-style virtual campus tour.
 
 ---
